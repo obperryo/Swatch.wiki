@@ -2,11 +2,11 @@
 
 Meeting/Desktop
 1. Have a pre-release meeting.
-1. Create a release folder setup using the folder template found here.
+1. Create a release folder setup using the folder template found [here](https://github.com/obperryo/Swatch/raw/master/Deployment%20Release%20Template.zip).
 1. Review fill out the checksheet found in the template folder.
-1. Apply version number to the files and folders.
+1. Apply the version number to the files and folders.
 1. Add Jira tracking Excel file to the deployment release folder.
-1. Have a release readiness meetings as needed.
+1. Have release readiness meetings as needed.
 1. When ready, continue with release and deployment.
 
 ### Release and deployment, execute in the following in order:
