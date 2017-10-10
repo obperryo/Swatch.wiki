@@ -1,3 +1,5 @@
+![Model Image](https://github.com/obperryo/Swatch/raw/master/IsoSwitch%20Release%20and%20Deployment%20Model%20v1.png)
+
 ### Release readiness:
 
 Meeting/Desktop
