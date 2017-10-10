@@ -1,15 +1,22 @@
-### Execute the following in order:
+### Release readiness:
 
-Desktop
+Meeting/Desktop
+1. Have a pre-release meeting.
 1. Create a release folder setup using the folder template found here.
 1. Review fill out the checksheet found in the template folder.
 1. Apply version number to the files and folders.
 1. Add Jira tracking Excel file to the deployment release folder.
+1. Have a release readiness meetings as needed.
+1. When ready, continue with release and deployment.
+
+### Release and deployment, execute in the following in order:
 
 WinSCP - `Develop to Cert only`
 1. Freeze developmnet activity.
 1. Backup IsoSwitch folder.
 1. Download IsoSwitch backup file to your local release folder.
+1. Backup MySQL database, prepend DEV and append yyyymmdd.
+1. Downlaod MySQL database to your local release folder.
 
 GitHub - `Develop to Cert only`
 1. Create new cert branch from develop branch.
