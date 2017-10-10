@@ -1,4 +1,3 @@
-# Release and Deployment Process
 ### Execute the following in order:
 
 Desktop
