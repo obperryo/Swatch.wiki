@@ -1,11 +1,36 @@
--Desktop
+# Release and Deployment Process
+### Execute the following in order:
 
-	Create release folder setup from template.
+Desktop
+1. 	Create release folder setup from template.
+1. 	Review Checksheet and populate.
+1. 	Add Jira tracking Excel file.
 
-	Review Checksheet and populate.
+GitHub
+1. 	Create new cert branch from develop branch.
 
-	Add Jira tracking Excel file.
+Eclipse
+1. 	Pull down new cert branch
+1. 	Run Gradle tasks and make all new jars.
+1. 	Run smoketest.
+1. 	Commit changes commenting version in the following format: release-x.x.x.rc and jar build.
+1. 	Pushed the new cert branch.
 
--GitHub
+GitHub
+1. 	Set branch protection on new cert branch (equal to setting in master branch).
+1. 	Create new pre-release in GitHub off new cert branch - Add Jiras to description.
+1. 	Download release zip file to your local release folder.
 
-	Create new cert branch from develop branch.
+Desktop
+1. 	Move WF1 jar files from zip folder Support Library to deployment folder.
+1. 	Apply version number to the folders.
+1. 	Complete rest of the deployment folder files by adding any additional config or jars.
+1. 	Complete deployment instructions using template in release folder template.
+1. 	Zip up deployment folder for to add to the deployment Jira.
+1. 	Review checksheet and complete.
+
+Jira
+1. 	Create deployment Jira and attach deployment instructions.
+
+GitHub
+1. 	Zip up release folder and attach to GitHub Release.
