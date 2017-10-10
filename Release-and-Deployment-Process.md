@@ -1,35 +1,46 @@
 ### Execute the following in order:
 
-Desktop
-1. 	Create release folder setup from template.
-1. 	Review Checksheet and populate.
-1. 	Add Jira tracking Excel file.
+Desktop - All
+1. Create release folder setup from template.
+1. Review Checksheet and populate.
+1. Add Jira tracking Excel file.
 
-GitHub
-1. 	Create new cert branch from develop branch.
+GitHub - Develop to Cert
+1. Create new cert branch from develop branch.
 
-Eclipse
-1. 	Pull down new cert branch
-1. 	Run Gradle tasks and make all new jars.
-1. 	Run smoketest.
-1. 	Commit changes commenting version in the following format: release-x.x.x.rc and jar build.
-1. 	Pushed the new cert branch.
+GitHub - Cert to Cert
+1. Create new cert branch from existing cert branch.
+1. Pull feature/fix branch to new cert branch.	
 
-GitHub
-1. 	Set branch protection on new cert branch (equal to setting in master branch).
-1. 	Create new pre-release in GitHub off new cert branch - Add Jiras to description.
-1. 	Download release zip file to your local release folder.
+GitHub - Cert to Master
+1. Pull request into master branch.		
+	
+Eclipse - Develop to Cert and Cert to Cert
+1. Pull down new cert branch.
+1. Run Gradle tasks and make all new jars.
+1. Run smoketest.
+1. Commit changes commenting version in the following format: release-x.x.x.rc and jar build.
+1. Pushed the new cert branch.
 
-Desktop
-1. 	Move WF1 jar files from zip folder Support Library to deployment folder.
-1. 	Apply version number to the folders.
-1. 	Complete rest of the deployment folder files by adding any additional config or jars.
-1. 	Complete deployment instructions using template in release folder template.
-1. 	Zip up deployment folder for to add to the deployment Jira.
-1. 	Review checksheet and complete.
+GitHub - Develop to Cert and Cert to Cert
+1. Set branch protection on new cert branch (equal to setting in master branch).
+1. Create new pre-release in GitHub off new cert branch - Add Jiras to description.
+1. Download release zip file to your local release folder.
+	
+GitHub - Cert to Master
+1. Create new release in GitHub off master branch - Add Jiras to description.
+1. Download release zip file to your local release folder.	
 
-Jira
-1. 	Create deployment Jira and attach deployment instructions.
+Desktop - All
+1. Move WF1 jar files from zip folder Support Library to deployment folder.
+1. Apply version number to the folders.
+1. Complete rest of the deployment folder files by adding any additional config or jars.
+1. Complete deployment instructions using template in release folder template.
+1. Zip up deployment folder for to add to the deployment Jira.
+1. Review checksheet and complete.
 
-GitHub
-1. 	Zip up release folder and attach to GitHub Release.
+Jira - All
+1. Create deployment Jira and attach deployment instructions.
+	
+GitHub - All
+1. Zip up release folder and attach to GitHub Release.
